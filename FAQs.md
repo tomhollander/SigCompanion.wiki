@@ -22,7 +22,7 @@ However Sigenstor systems also include a local API called "modbus" which provide
 
 Yes it is! I enjoy building apps as a hobby, and I have a real job that pays the bills, so I've chosen to make the app available as broadly as possible with no attempts to monetise it. 
 
-However if you love the app and want to show your appreciation, donations of any size are excepted at my [Ko-Fi page](https://ko-fi.com/tomhollander).
+However if you love the app and want to show your appreciation, donations of any size are accepted at my [Ko-Fi page](https://ko-fi.com/tomhollander).
 
 ## What's the roadmap? How can I provide feedback?
 
