@@ -10,9 +10,8 @@ To get around this, you can configure Sig Companion to read live data from the M
 
 ## How do I configure it?
 
-1. If you haven't done so, ask your installer to enable Modbus on your system. This just involves them toggling a switch in the Installer app, but unfortunately you cannot do this as a regular system owner.
-
-2. Turn on Modbus in your MySign app. You'll find this under **Settings > System Settings > Modbus TCP Server Settings**. Switch on the toggle switch and make a note of the IP address shown there.
+1. Turn on Modbus in your MySign app. You'll find this under **Settings > System Settings > Modbus TCP Server Settings**. Switch on the toggle switch and make a note of the IP address shown there.
+   - If the option to activate it does not show or work, you might need to ask your installer to enable it for you
 
 3. In Sig Companion, click Settings and toggle on **Get realtime data from Modbus interface**.
 
