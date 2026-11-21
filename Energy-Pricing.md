@@ -9,7 +9,7 @@ Sig Companion shows the most recent prices based on your configured energy tarif
 price showing whether they are high or low. You can influence when each appears by setting the "Low if below" and "Very High from"
 values in the app settings.
 
-<img width="1704" height="130" alt="image" src="https://github.com/user-attachments/assets/acd4e2b7-c439-4b34-bc3e-c7b2bad01924" />
+<img width="1704" height="125" alt="image" src="https://github.com/user-attachments/assets/acd4e2b7-c439-4b34-bc3e-c7b2bad01924" />
 
 The behaviour is as follows (same logic for each of the "buy" and "sell" prices):
  - When the current price is between the two numbers you enter, the price will be shown as "Medium" if it's in the lower 50% or "High" if it's in the top 50%
@@ -18,3 +18,8 @@ The behaviour is as follows (same logic for each of the "buy" and "sell" prices)
  - When the price is below zero, it shows as "Negative"
 
 ## Daily cost estimates
+
+The app shows estimates for the total cost of your energy, all day yesterday, and so far today. These are estimates and they might not match your actual bills for several reasons:
+1. The tariff rate card must be correct
+2. The app does not consider additional charges beyond the per-kWh cost such as daily supply charges, demand charges, etc
+3. The app uses energy usage as monitored by your Sigenergy system, not by your power meter. Energy losses or devices wired beyond Sigenergy's visibility might impact what the app can see. 
