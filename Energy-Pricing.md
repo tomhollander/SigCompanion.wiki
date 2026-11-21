@@ -9,7 +9,7 @@ Sig Companion shows the most recent prices based on your configured energy tarif
 price showing whether they are high or low. You can influence when each appears by setting the "Low if below" and "Very High from"
 values in the app settings.
 
-<img width="1704" height="125" alt="image" src="https://github.com/user-attachments/assets/acd4e2b7-c439-4b34-bc3e-c7b2bad01924" />
+<img width="1704" height="120" alt="image" src="https://github.com/user-attachments/assets/acd4e2b7-c439-4b34-bc3e-c7b2bad01924" />
 
 The behaviour is as follows (same logic for each of the "buy" and "sell" prices):
  - When the current price is between the two numbers you enter, the price will be shown as "Medium" if it's in the lower 50% or "High" if it's in the top 50%
