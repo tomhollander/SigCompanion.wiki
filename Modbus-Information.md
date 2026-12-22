@@ -15,6 +15,6 @@ To get around this, you can configure Sig Companion to read live data from the M
 
 3. In Sig Companion, click Settings and toggle on **Get realtime data from Modbus interface**. (The same option is also shown to you when you run the app the first time)
 
-4. This will reveal some additional settings. Paste the IP address you copied earlier into the **Host** field. You should leave **Port** with the default value (502) unless your installer configured it differently.
+4. This will reveal some additional settings. Paste the IP address you copied earlier into the **IP Address** field. You should leave **Port** with the default value (502) unless your installer configured it differently.
 
 5. Click Back to leave settings and return to the dashboard.
