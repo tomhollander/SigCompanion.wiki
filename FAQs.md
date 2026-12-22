@@ -10,7 +10,7 @@ In 2026 I upgraded to a Sigenergy Sigenstor system, and saw that while the MySig
 
 ## What platforms does it run on?
 
-Sig Companion is a .NET app using Avalonia UI for its user interface. This might not mean much to many of you, but it is a cross-platform technology allowing the application to run on a wide variety of platforms. However there is some effort involved in testing, packaging and releasing for each platform. For now I've only made a Store release for Android, but more platforms will be coming soon. 
+Sig Companion is a .NET app using Avalonia UI for its user interface, which is a cross-platform technology allowing me to target multiple platforms. The app is available on Windows, Android and Linux, with an iOS version in development.  
 
 ## Why doesn't the data refresh more often?
 
