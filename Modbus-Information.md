@@ -17,4 +17,7 @@ To get around this, you can configure Sig Companion to read live data from the M
 
 4. This will reveal some additional settings. Paste the IP address you copied earlier into the **IP Address** field. You should leave **Port** with the default value (502) unless your installer configured it differently.
 
+<img width="740" height="257" alt="image" src="https://github.com/user-attachments/assets/c0e87e47-5d3d-44b8-a181-59ab15eaf63e" />
+
+
 5. Click Back to leave settings and return to the dashboard.
