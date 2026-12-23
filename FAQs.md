@@ -20,9 +20,9 @@ However Sigenstor systems also include a local API called "modbus" which provide
 
 ## Is it really free? What's the catch?
 
-Yes it is (with one platform exception, described below)! I enjoy building apps as a hobby, and I have a real job that pays the bills, so I've chosen to make the app available as broadly as possible with no attempts to monetise it. 
+Yes it is! I enjoy building apps as a hobby, and I have a real job that pays the bills, so I've chosen to make the app available as broadly as possible with no attempts to monetise it. 
 
-The exception is the iOS version. Apple imposes significant costs to develop for their ecosystem, making it infeasible to provide apps for free. However rather than filling the app with ads or charging ongoing subscriptions, I've chosen to charge a small one-time cost for iOS users, which contributes to the platform development costs. 
+However it's worth pointing out that Apple imposes significant costs to develop for their ecosystem, making it hard to provide apps for free. If you'd like me to keep supporting iOS, donations are highly appreciated. 
 
 Regardless of what platform you use, if you love the app and want to show your appreciation, donations of any size are accepted at my [Ko-Fi page](https://ko-fi.com/tomhollander).
 
