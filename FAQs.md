@@ -16,7 +16,7 @@ Sig Companion is a .NET app using Avalonia UI for its user interface, which is a
 
 Sig Companion uses Signergy's official cloud API to retrieve data. Signenergy has implemented rate limiting on this API, only allowing most data to be accessed once every 5 minutes. This is an API limitation and not something I (or anybody outside Sigenergy) can change.
 
-However Sigenstor systems also include a local API called "modbus" which provides realtime data about your system. Once enabled on your system, you can configure Sig Companion to use this interface and the data will refresh every 10 seconds. For details see [Modbus Information](/tomhollander/SigCompanion/wiki/Modbus-Information)
+However Sigenstor systems also include a local API called "modbus" which provides realtime data about your system. Once enabled on your system, you can configure Sig Companion to use this interface and the data will refresh every 10 seconds, provided your device is connected to the same local network as your Sigenergy system. For details see [Modbus Information](/tomhollander/SigCompanion/wiki/Modbus-Information)
 
 ## Is it really free? What's the catch?
 
