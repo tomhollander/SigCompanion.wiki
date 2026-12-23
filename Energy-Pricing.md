@@ -22,4 +22,4 @@ The behaviour is as follows (same logic for each of the "buy" and "sell" prices)
 The app shows estimates for the total cost of your energy, all day yesterday, and so far today. These are estimates and they might not match your actual bills for several reasons:
 1. The tariff rate card must be correct
 2. Sigenergy can incorporate daily supply charges for some plans, but other costs such as demand charges might not be shown
-3. The app uses energy usage as monitored by your Sigenergy system, not by your power meter. Energy losses or devices wired beyond Sigenergy's visibility might impact what the app can see. 
+3. The app calculates costs based on energy usage as monitored by your Sigenergy system, not by your power meter. Energy losses or devices wired beyond Sigenergy's visibility might impact what the app can see. 
